@@ -9,5 +9,6 @@ This is a simple breadcrumb component that can be used in angularjs applications
       app.directive('mdBreadcrumb', breadcrumbDirective)
 * Make sure all the files included correctly related to the path of the application
 * Use `mdBreadcrumb` directive as an element or attribute
+
       <md-breadcrumb></md-breadcrumb> or <div md-breadcrumb></div>
     
